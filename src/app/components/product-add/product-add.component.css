@@ -1,0 +1,75 @@
+.container {
+  max-width: 400px;
+  margin: 2rem auto;
+  padding: 1.5rem 2rem;
+  background: #f9f9f9;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-group {
+  margin-bottom: 1.25rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 600;
+  color: #333;
+}
+
+input[type="text"] {
+  width: 100%;
+  padding: 0.5rem 0.75rem;
+  font-size: 1rem;
+  border: 1.8px solid #ccc;
+  border-radius: 4px;
+  transition: border-color 0.2s ease-in-out;
+}
+
+input[type="text"]:focus {
+  outline: none;
+  border-color: #4caf50;
+  box-shadow: 0 0 5px rgba(76, 175, 80, 0.5);
+}
+
+input.form-check {
+  width: auto;
+  margin-left: 0;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+small {
+  color: #e74c3c; /* nice red for errors */
+  font-size: 0.85rem;
+  margin-top: 0.3rem;
+  display: block;
+}
+
+button.btn {
+  padding: 0.6rem 1.4rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  background-color: #4caf50;
+  color: white;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+button.btn:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+button.btn:not(:disabled):hover {
+  background-color: #388e3c;
+}
