@@ -16,6 +16,7 @@ export class ProductsComponent implements OnInit{
 constructor (private productsService: ProductsService, private router: Router){}
 
   ngOnInit(): void {
+    this.onGetAllProducts();
   }
 
   columns = ["ID", "Name", "Price", "Quantity", "Selected", "Available"]
@@ -27,7 +28,7 @@ constructor (private productsService: ProductsService, private router: Router){}
     },err=>{
        console.log(err)
     })
-    
+
   }
 // Il est possible d'utiliser directement products comme Observable
   onGetAllProductsObservable(){
@@ -68,7 +69,7 @@ this.products$=this.productsService.getAllProducts();
   }
 
   onSearchProducts(dataForm: any){
-    console.log("ECOOO",dataForm.keyword)
+    console.log("Search Product",dataForm.keyword)
     this.productsService.searchProducts(dataForm.keyword).subscribe(data=>{
       this.products= data
       console.log(this.products)
